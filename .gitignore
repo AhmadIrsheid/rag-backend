@@ -1,0 +1,57 @@
+# ---------- Python ----------
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ---------- Secrets / Env ----------
+.env
+.env.*
+!.env.example
+
+# ---------- RAG data / caches (do NOT commit) ----------
+app/.cache/
+.cache/
+chroma_store/
+chroma/
+cache/
+*.sqlite3
+
+# ---------- Uploaded / source PDFs (large binaries) ----------
+app/data/*.pdf
+app/data/*.PDF
+
+# ---------- Model weights (huge) ----------
+*.gguf
+*.safetensors
+*.bin
+models/
+
+# ---------- Installers / archives ----------
+*.exe
+*.msi
+*.whl
+*.zip
+*.crdownload
+
+# ---------- OS / Editor ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# rag_scripts artifacts
+rag_scripts/*.pdf
+rag_scripts/*.PDF
+rag_scripts/.deepeval/
+**/.deepeval/
+*.deepeval_telemetry.txt
+
+# Dev-only scripts & experiments (excluded from final repo)
+rag_scripts/
+patch_*.py
